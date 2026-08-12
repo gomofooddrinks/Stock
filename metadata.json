@@ -1,0 +1,6 @@
+{
+  "name": "Gestão de Stock",
+  "description": "Gestão de stock para Roulote e Casa com integração e sincronização do Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
