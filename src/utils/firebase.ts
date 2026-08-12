@@ -141,7 +141,7 @@ export const requestGisToken = async (): Promise<{ user: any; accessToken: strin
         },
       });
 
-      client.requestAccessToken({ prompt: 'consent', hint: 'gomo.food.drinks@gmail.com' });
+      client.requestAccessToken({ prompt: '', hint: 'gomo.food.drinks@gmail.com' });
     } catch (err) {
       reject(err);
     }
